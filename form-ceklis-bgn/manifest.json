@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Form Ceklis BGN – Otomasi",
+  "version": "1.1.0",
+  "description": "Menyimpan konfigurasi dan membantu mengisi Google Form BGN dengan cepat dan mudah.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Form Ceklis BGN – Otomasi",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

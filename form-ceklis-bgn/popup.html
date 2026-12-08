@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Form Ceklis BGN</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path fill="currentColor" d="M19.4 13a7.9 7.9 0 0 0 0-2l2.1-1.6a.5.5 0 0 0 .1-.6l-2-3.5a.5.5 0 0 0-.6-.2l-2.5 1a7.3 7.3 0 0 0-1.7-1l-.4-2.6a.5.5 0 0 0-.5-.4h-4a.5.5 0 0 0-.5.4l-.4 2.6a7.3 7.3 0 0 0-1.7 1l-2.5-1a.5.5 0 0 0-.6.2l-2 3.5a.5.5 0 0 0 .1.6L4.6 11a7.9 7.9 0 0 0 0 2l-2.1 1.6a.5.5 0 0 0-.1.6l2 3.5c.1.2.4.3.6.2l2.5-1c.5.4 1.1.7 1.7 1l.4 2.6c0 .2.2.4.5.4h4c.3 0 .5-.2.5-.4l.4-2.6c.6-.3 1.2-.6 1.7-1l2.5 1c.2.1.5 0 .6-.2l2-3.5a.5.5 0 0 0-.1-.6L19.4 13zM12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.2" fill="currentColor"/><path fill="currentColor" d="M3.8 20.5c0-4 3.6-6.6 8.2-6.6s8.2 2.6 8.2 6.6c0 .6-.4 1-1 1H4.8c-.6 0-1-.4-1-1z"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path fill="currentColor" d="M5 21V4.5C5 3.7 5.7 3 6.5 3h11c.8 0 1.5.7 1.5 1.5V21h-5v-4h-4v4H5zm3-14v2h2V7H8zm3 0v2h2V7h-2zm3 0v2h2V7h-2zM8 11v2h2v-2H8zm3 0v2h2v-2h-2zm3 0v2h2v-2h-2z" fill-rule="evenodd"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8 2 5 5 5 9c0 5.2 6.2 12.2 6.5 12.6.3.3.7.3 1 0C12.8 21.2 19 14.2 19 9c0-4-3-7-7-7zm0 9.8A2.8 2.8 0 1 1 12 6.2a2.8 2.8 0 0 1 0 5.6z" fill-rule="evenodd"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.8l-12-7.5A1 1 0 0 0 7 4.5z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <linearGradient id="ig" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#fdc468"/><stop offset=".35" stop-color="#f0455a"/><stop offset=".7" stop-color="#c13584"/><stop offset="1" stop-color="#5b51d8"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<main class="card">
+
+  <header class="top">
+    <div class="logo"><img src="icons/icon128.png" alt="Logo BGN"></div>
+    <div class="titles">
+      <h1>Form Ceklis BGN</h1>
+      <p><strong>Otomasi</strong> – isi form dengan cepat dan mudah</p>
+    </div>
+    <span id="readyBadge" class="badge badge-warn" title="Status konfigurasi">
+      <svg class="ic"><use href="#i-check"/></svg><b id="readyText">Lengkapi data</b>
+    </span>
+    <svg class="wave-top" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="gGold" x1="0" x2="1"><stop offset="0" stop-color="#f6b82a"/><stop offset="1" stop-color="#ffd264"/></linearGradient>
+        <linearGradient id="gBlue" x1="0" x2="1"><stop offset="0" stop-color="#1e4fd8"/><stop offset="1" stop-color="#0b2f8f"/></linearGradient>
+      </defs>
+      <path d="M30 100 C130 98 215 72 300 28 L300 56 C225 92 140 102 30 100 Z" fill="url(#gGold)"/>
+      <path d="M60 100 C150 100 235 82 300 50 L300 100 Z" fill="url(#gBlue)"/>
+    </svg>
+  </header>
+
+  <section class="body">
+    <div class="section-title">
+      <h2><svg class="ic gear"><use href="#i-gear"/></svg>Konfigurasi Data</h2>
+      <span id="autosave" class="autosave" aria-live="polite"><svg class="ic"><use href="#i-check"/></svg><span id="autosaveText">Tersimpan otomatis</span></span>
+    </div>
+
+    <div class="field">
+      <label for="nama">Nama</label>
+      <div class="control">
+        <svg class="ic lead"><use href="#i-user"/></svg>
+        <input id="nama" type="text" placeholder="Masukkan nama lengkap" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="sppg">Nama SPPG</label>
+      <div class="control">
+        <svg class="ic lead"><use href="#i-building"/></svg>
+        <input id="sppg" type="text" placeholder="Masukkan nama SPPG" autocomplete="off" spellcheck="false">
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="wilayah">Wilayah <small>(pilih satu)</small></label>
+      <div class="control">
+        <svg class="ic lead"><use href="#i-pin"/></svg>
+        <select id="wilayah">
+          <option value="">Pilih wilayah</option>
+          <option>Banten</option>
+          <option>Jawa Barat</option>
+          <option>Jawa Tengah</option>
+          <option>DI Yogyakarta</option>
+          <option>Papua Barat</option>
+          <option>Papua Barat Daya</option>
+        </select>
+        <svg class="ic chev"><use href="#i-chevron"/></svg>
+      </div>
+    </div>
+
+    <button id="run" type="button" class="btn btn-primary">
+      <svg class="ic"><use href="#i-play"/></svg><span id="runText">ENTER / ISI FORM</span>
+    </button>
+    <div id="status" class="status" role="status" aria-live="polite">Buka Google Form BGN, lalu tekan tombol di atas.</div>
+  </section>
+
+  <footer class="foot">
+    <div class="copy"><span class="line"></span><span>© 2026 Form Ceklis BGN – Otomasi</span><span class="line"></span></div>
+    <div class="by">
+      Dibuat oleh
+      <a href="https://www.instagram.com/mhaidar.10/" target="_blank" rel="noopener noreferrer">
+        <svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.2" y="2.2" width="19.6" height="19.6" rx="5.6" fill="none" stroke="url(#ig)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="url(#ig)" stroke-width="2.2"/><circle cx="17.6" cy="6.4" r="1.3" fill="#c13584"/></svg>@mhaidar.10
+      </a>
+    </div>
+    <svg class="wave-bottom" viewBox="0 0 400 24" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 4 C60 18 130 24 210 24 L0 24 Z" fill="#1e4fd8"/>
+      <path d="M0 14 C70 22 140 24 210 24 L0 24 Z" fill="#0b2f8f"/>
+      <path d="M400 0 C365 14 300 23 230 24 L400 24 Z" fill="#f6b82a"/>
+      <path d="M400 9 C370 20 320 24 270 24 L400 24 Z" fill="#1e4fd8"/>
+    </svg>
+  </footer>
+
+</main>
+<script src="popup.js"></script>
+</body>
+</html>
